@@ -89,7 +89,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Imdb Api Agentic Access](https://apis.io/agentic-access/imdb-api/imdb-api-agentic-access/)
+- [IMDb-API Agentic Access](https://apis.io/agentic-access/imdb-api/imdb-api-agentic-access/)
 
 #### JSON Schema (5)
 
@@ -105,9 +105,9 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Imdb Api Name Structure](https://apis.io/json-structure/imdb-api/imdb-api-name-structure/)
-- [Imdb Api Rating Structure](https://apis.io/json-structure/imdb-api/imdb-api-rating-structure/)
-- [Imdb Api Title Structure](https://apis.io/json-structure/imdb-api/imdb-api-title-structure/)
+- [IMDb-API Name Structure](https://apis.io/json-structure/imdb-api/imdb-api-name-structure/)
+- [IMDb-API Rating Structure](https://apis.io/json-structure/imdb-api/imdb-api-rating-structure/)
+- [IMDb-API Title Structure](https://apis.io/json-structure/imdb-api/imdb-api-title-structure/)
 
 #### JSON-LD (1)
 
@@ -125,12 +125,12 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Imdb Api Fullcast Example](https://apis.io/examples/imdb-api/imdb-api-fullcast-example/)
-- [Imdb Api Ratings Example](https://apis.io/examples/imdb-api/imdb-api-ratings-example/)
-- [Imdb Api Search Example](https://apis.io/examples/imdb-api/imdb-api-search-example/)
-- [Imdb Api Title Example](https://apis.io/examples/imdb-api/imdb-api-title-example/)
-- [Imdb Api Top250Movies Example](https://apis.io/examples/imdb-api/imdb-api-top250movies-example/)
-- [Imdb Api Usage Example](https://apis.io/examples/imdb-api/imdb-api-usage-example/)
+- [IMDb-API Fullcast Example](https://apis.io/examples/imdb-api/imdb-api-fullcast-example/)
+- [IMDb-API Ratings Example](https://apis.io/examples/imdb-api/imdb-api-ratings-example/)
+- [IMDb-API Search Example](https://apis.io/examples/imdb-api/imdb-api-search-example/)
+- [IMDb-API Title Example](https://apis.io/examples/imdb-api/imdb-api-title-example/)
+- [IMDb-API Top250Movies Example](https://apis.io/examples/imdb-api/imdb-api-top250movies-example/)
+- [IMDb-API Usage Example](https://apis.io/examples/imdb-api/imdb-api-usage-example/)
 
 #### Collections (7)
 
@@ -155,26 +155,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Imdb Api Authentication](https://apis.io/security/imdb-api/imdb-api-authentication/)
-- [Imdb Api Domain Security](https://apis.io/security/imdb-api/imdb-api-domain-security/)
+- [IMDb-API Authentication](https://apis.io/security/imdb-api/imdb-api-authentication/)
+- [IMDb-API Domain Security](https://apis.io/security/imdb-api/imdb-api-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Imdb Api Plans Pricing](https://apis.io/plans/imdb-api/imdb-api-plans-pricing/)
+- [IMDb-API Plans Pricing](https://apis.io/plans/imdb-api/imdb-api-plans-pricing/)
+- [IMDb-API Price Estimates](https://apis.io/plans/imdb-api/imdb-api-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Imdb Api Rate Limits](https://apis.io/rate-limits/imdb-api/imdb-api-rate-limits/)
+- [IMDb-API Rate Limits](https://apis.io/rate-limits/imdb-api/imdb-api-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Imdb Api Finops](https://apis.io/finops/imdb-api/imdb-api-finops/)
+- [IMDb-API Finops](https://apis.io/finops/imdb-api/imdb-api-finops/)
 
 ## Where to find this API
 
@@ -183,22 +184,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://tv-api.com/)
 - [Pricing](https://tv-api.com/pricing)
 - [Blog](https://tv-api.com/blog/)
+- [Terms of service](https://tv-api.com/terms)
 - [GitHub](https://github.com/IMDb-API)
+- [Status](https://tv-api.com/Status)
 
 ## API Evangelist rating
 
-**Kin Score 40.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 63.0 |
+| Discoverability | 66.1 |
+| Contract quality | 70.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 31.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 23.1** — agent-aware
+**Agent readiness 22.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -223,8 +226,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/imdb-api/](https://apis.io/providers/imdb-api/).
 
